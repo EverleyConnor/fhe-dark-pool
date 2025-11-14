@@ -1,0 +1,41 @@
+{
+  "name": "fhe-dark-pool-dex",
+  "version": "1.0.0",
+  "description": "Privacy-preserving Dark Pool DEX built with Zama fhEVM technology",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network zama-testnet",
+    "node": "hardhat node",
+    "frontend": "cd frontend && npm start",
+    "frontend:install": "cd frontend && npm install",
+    "clean": "hardhat clean && rm -rf cache artifacts"
+  },
+  "keywords": [
+    "fhEVM",
+    "Zama",
+    "FHE",
+    "Dark Pool",
+    "DEX",
+    "Privacy",
+    "Blockchain"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/hardhat-upgrades": "^3.0.0",
+    "hardhat": "^2.19.0",
+    "hardhat-gas-reporter": "^1.0.9",
+    "solidity-coverage": "^0.8.5"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.3.1",
+    "fhevm": "^0.3.0",
+    "fhevm-contracts": "^0.3.0"
+  }
+}
+

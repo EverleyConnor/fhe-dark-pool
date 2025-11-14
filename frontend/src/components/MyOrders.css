@@ -1,0 +1,221 @@
+.my-orders {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.refresh-btn {
+  background: #f0f0f0;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.refresh-btn:hover:not(:disabled) {
+  background: #667eea;
+  transform: rotate(180deg);
+}
+
+.refresh-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.orders-list {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+}
+
+.order-item {
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+}
+
+.order-item:hover {
+  border-color: #667eea;
+  box-shadow: 0 3px 10px rgba(102, 126, 234, 0.1);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.order-type-badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: 5px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: white;
+}
+
+.order-type-badge.buy {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.order-type-badge.sell {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+}
+
+.order-status {
+  padding: 0.35rem 0.75rem;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.order-status.active {
+  background: rgba(102, 126, 234, 0.1);
+  color: #667eea;
+}
+
+.order-status.filled {
+  background: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+
+.order-status.cancelled {
+  background: rgba(102, 102, 102, 0.1);
+  color: #666;
+}
+
+.order-status.partial {
+  background: rgba(255, 165, 0, 0.1);
+  color: #ff8c00;
+}
+
+.order-details {
+  margin-bottom: 0.75rem;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.detail-row .label {
+  color: #666;
+}
+
+.detail-row .value {
+  font-weight: 600;
+  color: #333;
+}
+
+.encrypted-notice {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  border: 1px solid #667eea;
+  border-radius: 5px;
+  padding: 0.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #667eea;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.order-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.decrypt-btn, .cancel-btn {
+  padding: 0.625rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.decrypt-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.decrypt-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);
+}
+
+.cancel-btn {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.cancel-btn:hover {
+  background: #e74c3c;
+  color: white;
+}
+
+.decrypted-info {
+  background: rgba(16, 185, 129, 0.05);
+  border: 2px solid #10b981;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.decrypted-info h4 {
+  color: #10b981;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.decrypted-info .detail-row {
+  margin-bottom: 0.5rem;
+}
+
+.decrypted-info .detail-row:last-child {
+  margin-bottom: 0;
+}
+
+.loading, .no-orders {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #666;
+}
+
+.no-orders p {
+  margin: 0.5rem 0;
+}
+
+.hint {
+  font-size: 0.9rem;
+  color: #999;
+}
+
+.orders-footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 2px solid #f0f0f0;
+}
+
+.info-text {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0;
+}
+
